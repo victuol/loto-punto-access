@@ -226,9 +226,8 @@ function Hero() {
           <span className="text-white/50">No fraud</span>
         </h1>
         <p className="mt-6 max-w-md text-lg leading-relaxed text-ink/70">
-          Withdraw cash with just your phone number and a one-time code sent to
-          your phone. Your bank pays the ATM instantly — no card network in
-          between.
+          Withdraw cash with just your phone number and a one-time password. No
+          card network in between.
         </p>
         <div className="mt-8 flex flex-wrap items-center gap-4">
           <a
