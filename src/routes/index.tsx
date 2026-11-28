@@ -16,9 +16,9 @@ export const Route = createFileRoute("/")({
   component: Index,
   head: () => ({
     meta: [
-      { title: "Loto Punto — Secure cardless ATM cash access" },
-      { name: "description", content: "Loto Punto is a cardless ATM: withdraw cash with your phone number and a one-time code, settled instantly over FedNow and RTP — no card, no skimmers, no PIN pad." },
-      { property: "og:title", content: "Loto Punto — Secure cardless ATM cash access" },
+      { title: "Loto Punto: Secure cardless ATM cash access" },
+      { name: "description", content: "Loto Punto is a cardless ATM: withdraw cash with your phone number and a one-time code, settled instantly over FedNow and RTP. No card, no PIN pad, no fraud." },
+      { property: "og:title", content: "Loto Punto: Secure cardless ATM cash access" },
       { property: "og:description", content: "Phone number + one-time code + instant payment rails. A cardless ATM that removes skimming risk and card-network fees." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "/" },
@@ -303,7 +303,7 @@ function Solution() {
     {
       step: "1",
       title: "Enter your phone number",
-      body: "No card and no PIN. Your mobile number identifies your account at the ATM — nothing to skim, clone or forget.",
+      body: "No card and no PIN. Your mobile number identifies your account at the ATM, so there is nothing to skim, clone or forget.",
       tone: "brand",
     },
     {
@@ -315,7 +315,7 @@ function Solution() {
     {
       step: "3",
       title: "Instant, direct payment",
-      body: "Your bank pays over FedNow and RTP instant rails — no Visa or Mastercard switch, no interchange tolls. Settlement is immediate and the cash is dispensed.",
+      body: "Your bank pays over FedNow and RTP instant rails. No Visa or Mastercard switch, no interchange tolls. Settlement is immediate and the cash is dispensed.",
       tone: "neutral",
     },
   ];
@@ -377,7 +377,7 @@ function ResearchBand() {
             <p className="mt-4 text-pretty leading-relaxed text-ink/60">
               Removing the card shifts risk away from hardware and toward
               software, identity and telecom channels. The research names those
-              new threats openly — SIM swapping, mobile malware and scams that
+              new threats openly: SIM swapping, mobile malware and scams that
               trick people into sharing their one-time code.
             </p>
           </div>
@@ -414,7 +414,7 @@ function DemoSection() {
           </h2>
           <p className="mt-3 text-ink/60">
             Phone number, one-time code, instant payment, cash. Press play and
-            the video starts right here — nothing loads from YouTube until you
+            the video starts right here. Nothing loads from YouTube until you
             click.
           </p>
         </div>
@@ -467,8 +467,8 @@ function PaperSection() {
         </h2>
         <p className="mt-4 text-pretty leading-relaxed text-ink/60">
           The paper proposes a distributed ATM where the phone replaces the card
-          and PIN, and real-time account-to-account rails replace card networks
-          — removing physical skimming risk while settling every withdrawal
+          and PIN, and real-time account-to-account rails replace card networks.
+          This removes physical skimming risk while settling every withdrawal
           instantly.
         </p>
       </div>
@@ -526,7 +526,7 @@ function PaperSection() {
 function Footer() {
   return (
     <footer className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-glass-border pt-8 text-sm text-ink/40 md:flex-row">
-      <span>Loto Punto — concept prototype · Secure cardless cash access</span>
+      <span>Loto Punto · concept prototype · Secure cardless cash access</span>
       <span>Bringing affordable cash back to banking deserts</span>
     </footer>
   );

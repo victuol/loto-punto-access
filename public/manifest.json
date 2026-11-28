@@ -1,7 +1,7 @@
 {
-  "name": "Loto Punto — Cardless cash access",
+  "name": "Loto Punto: Cardless cash access",
   "short_name": "Loto Punto",
-  "description": "A cardless ATM interface using dynamic QR codes and mobile banking to lower transaction fees in banking deserts.",
+  "description": "A cardless ATM interface using your phone number and a one-time code to bring secure cash access back to banking deserts.",
   "id": "/",
   "start_url": "/",
   "scope": "/",

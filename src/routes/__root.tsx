@@ -88,10 +88,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { name: "description", content: "Loto Punto — a cardless ATM interface using dynamic QR codes and mobile banking integration to bring affordable cash access back to U.S. banking deserts." },
+      { name: "description", content: "Loto Punto: a cardless ATM interface using your phone number and a one-time code to bring affordable cash access back to U.S. banking deserts." },
       { name: "author", content: "Loto Punto" },
-      { property: "og:title", content: "Loto Punto — Cardless cash access for banking deserts" },
-      { property: "og:description", content: "A cardless ATM interface using dynamic QR codes and mobile banking to lower transaction fees where traditional branches have disappeared." },
+      { property: "og:title", content: "Loto Punto: Cardless cash access for banking deserts" },
+      { property: "og:description", content: "A cardless ATM interface using your phone number and a one-time code to bring secure cash access back where traditional branches have disappeared." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "theme-color", content: "#0b0e14" },
