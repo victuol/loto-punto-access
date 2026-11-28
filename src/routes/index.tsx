@@ -282,13 +282,14 @@ function Problem() {
         <p className="text-pretty text-lg leading-relaxed text-ink/70">
           Physical cards keep ATMs exposed to skimmers, fake keypad overlays and
           chip-fallback attacks that force terminals back to the easily cloned
-          magnetic stripe. A single skimming device can harvest 750–1,000 cards
-          in just three days — roughly $30,000 stolen before anyone notices.
+          magnetic stripe. A single skimming device can harvest 750 to 1,000
+          cards in just three days, roughly $30,000 stolen before anyone
+          notices.
         </p>
         <p className="text-pretty text-lg leading-relaxed text-ink/70">
           Meanwhile, U.S. bank branches fell 5.6% between 2019 and 2023, yet
           over 83% of consumers still rely on cash every month. Tapping a phone
-          instead of a card doesn&apos;t fix the problem — it only digitizes the
+          instead of a card doesn&apos;t fix the problem. It only digitizes the
           first touch, leaving the same decades-old process and weaknesses in
           place.
         </p>
