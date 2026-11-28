@@ -5,8 +5,8 @@ import paperAsset from "@/assets/agentic-teller-machines.pdf.asset.json";
 /**
  * Loto Punto — marketing landing page (English).
  *
- * Frosted Financial Minimal direction: dark "deep" canvas, sky-blue brand,
- * teal accent, glassmorphism surfaces, ambient gradient blobs.
+ * Frosted Financial Minimal direction: white canvas, black type,
+ * golden yellow accents, glassmorphism surfaces, ambient gradient blobs.
  *
  * The Figma interface is embedded into the marked container below
  * (`#loto-embed`). To embed a prototype, drop a Figma iframe inside the
@@ -31,7 +31,7 @@ export const Route = createFileRoute("/")({
 function Logo() {
   return (
     <a href="#top" className="flex items-center gap-2.5 text-ink">
-      <span className="grid size-9 place-items-center rounded-xl bg-brand/90 font-display text-lg font-bold text-deep">
+      <span className="grid size-9 place-items-center rounded-xl bg-brand/90 font-display text-lg font-bold text-primary-foreground">
         L
       </span>
       <span className="font-display text-lg font-semibold tracking-tight">
@@ -45,7 +45,7 @@ function Nav() {
   return (
     <nav className="flex items-center justify-between rounded-2xl border border-glass-border bg-glass px-6 py-4 backdrop-blur-xl">
       <Logo />
-      <div className="hidden items-center gap-8 text-sm text-ink/70 md:flex">
+      <div className="hidden items-center gap-8 text-sm text-muted-foreground md:flex">
         <a href="#problem" className="transition-colors hover:text-ink">The Problem</a>
         <a href="#solution" className="transition-colors hover:text-ink">Solution</a>
         <a href="#demo" className="transition-colors hover:text-ink">Prototype</a>
@@ -54,7 +54,7 @@ function Nav() {
       </div>
       <a
         href="#demo"
-        className="rounded-lg border border-glass-border bg-glass px-4 py-2 text-sm font-medium text-ink backdrop-blur transition-colors hover:bg-white/15"
+        className="rounded-lg border border-glass-border bg-glass px-4 py-2 text-sm font-medium text-ink backdrop-blur transition-colors hover:bg-secondary"
       >
         Request access
       </a>
@@ -81,14 +81,14 @@ function FigmaEmbedSlot({
   children?: ReactNode;
 }) {
   return (
-    <div className="relative">
-      <div className="absolute -inset-4 rounded-[2rem] bg-gradient-to-tr from-brand/30 to-accent/20 blur-2xl" />
+    <div className="relative min-w-0">
+      <div className="absolute -inset-4 rounded-[2rem] bg-gradient-to-tr from-brand/12 to-brand/5 blur-2xl" />
       <div className="relative rounded-3xl border border-glass-border bg-glass p-3 shadow-2xl backdrop-blur-2xl">
         <div className="flex items-center gap-2 px-2 pb-3">
-          <span className="size-2.5 rounded-full bg-white/30" />
-          <span className="size-2.5 rounded-full bg-white/30" />
-          <span className="size-2.5 rounded-full bg-white/30" />
-          <span className="ml-2 text-[11px] font-medium uppercase tracking-[0.2em] text-white/40">
+          <span className="size-2.5 rounded-full bg-ink/20" />
+          <span className="size-2.5 rounded-full bg-ink/20" />
+          <span className="size-2.5 rounded-full bg-ink/20" />
+          <span className="ml-2 text-[11px] font-medium uppercase tracking-[0.2em] text-muted-foreground">
             {label}
           </span>
         </div>
@@ -99,20 +99,20 @@ function FigmaEmbedSlot({
           data-figma-embed={embed === "figma" ? "" : undefined}
           className={
             children
-              ? "w-full overflow-hidden rounded-2xl border border-white/10 bg-white/5"
-              : "grid w-full place-items-center rounded-2xl border border-dashed border-white/20 bg-white/5"
+              ? "w-full overflow-hidden rounded-2xl border border-glass-border bg-secondary/60"
+              : "grid w-full place-items-center rounded-2xl border border-dashed border-glass-border bg-secondary/60"
           }
           style={{ aspectRatio: aspect, minHeight: "clamp(360px, 50vw, 560px)" }}
         >
           {children ?? (
             <div className="text-center">
-              <div className="mx-auto grid size-14 place-items-center rounded-2xl border border-white/20 bg-white/10 font-display text-2xl font-bold text-white/70">
+              <div className="mx-auto grid size-14 place-items-center rounded-2xl border border-glass-border bg-secondary font-display text-2xl font-bold text-foreground">
                 ▶
               </div>
-              <div className="mt-3 text-sm font-medium text-white/70">
+              <div className="mt-3 text-sm font-medium text-foreground">
                 Interface embed point
               </div>
-              <div className="mt-1 text-xs text-white/40">
+              <div className="mt-1 text-xs text-muted-foreground">
                 Paste your Figma embed code here
               </div>
             </div>
@@ -142,10 +142,10 @@ function LazyFigma({ src }: { src: string }) {
       className="grid size-full place-items-center text-center"
     >
       <span>
-        <span className="mx-auto grid size-14 place-items-center rounded-2xl border border-white/20 bg-white/10 font-display text-2xl font-bold text-white/70">
+        <span className="mx-auto grid size-14 place-items-center rounded-2xl border border-glass-border bg-secondary font-display text-2xl font-bold text-foreground">
           ▶
         </span>
-        <span className="mt-3 block text-sm font-medium text-white/80">
+        <span className="mt-3 block text-sm font-medium text-foreground">
           Load interactive prototype
         </span>
       </span>
@@ -197,16 +197,16 @@ function LazyYouTube({
         />
       ) : null}
       <span
-        className="absolute inset-0 bg-gradient-to-t from-deep/85 via-deep/30 to-deep/50"
+        className="absolute inset-0 bg-gradient-to-t from-media-overlay/85 via-media-overlay/30 to-media-overlay/50"
         aria-hidden="true"
       />
       <span className="relative flex flex-col items-center gap-3 px-6">
-        <span className="grid size-16 place-items-center rounded-full border border-white/25 bg-brand/90 text-deep shadow-xl shadow-brand/30 transition-transform duration-200 group-hover:scale-105">
+        <span className="grid size-16 place-items-center rounded-full border border-media-foreground/25 bg-brand/90 text-primary-foreground shadow-xl shadow-brand/30 transition-transform duration-200 group-hover:scale-105">
           <svg viewBox="0 0 24 24" fill="currentColor" className="ml-1 size-6" aria-hidden="true">
             <path d="M8 5v14l11-7z" />
           </svg>
         </span>
-        <span className="text-sm font-medium text-white/85">Play video</span>
+        <span className="text-sm font-medium text-media-foreground">Play video</span>
       </span>
     </button>
   );
@@ -215,7 +215,7 @@ function LazyYouTube({
 function Hero() {
   return (
     <section id="top" className="mt-14 grid items-center gap-10 lg:grid-cols-2">
-      <div>
+      <div className="min-w-0">
         <span className="inline-flex items-center gap-2 rounded-full border border-glass-border bg-glass px-3 py-1 text-xs font-medium text-accent backdrop-blur">
           <span className="size-1.5 rounded-full bg-accent" />
           Financial access, reimagined
@@ -223,36 +223,36 @@ function Hero() {
         <h1 className="mt-5 font-display text-5xl font-bold leading-[1.05] tracking-tight md:text-6xl">
           No card. No PIN pad.
           <br />
-          <span className="text-white/50">No fraud</span>
+          <span className="text-muted-foreground">No fraud</span>
         </h1>
-        <p className="mt-6 max-w-md text-lg leading-relaxed text-ink/70">
+        <p className="mt-6 max-w-md text-lg leading-relaxed text-muted-foreground">
           Withdraw cash with just your phone number and a one-time password. No
           card network in between.
         </p>
         <div className="mt-8 flex flex-wrap items-center gap-4">
           <a
             href="#demo"
-            className="rounded-xl bg-brand px-6 py-3.5 font-medium text-deep shadow-lg shadow-brand/30 transition-colors hover:bg-brand/90"
+            className="rounded-xl bg-brand px-6 py-3.5 font-medium text-primary-foreground shadow-lg shadow-brand/30 transition-colors hover:bg-brand/90"
           >
             Try the interface
           </a>
           <a
             href="#research"
-            className="rounded-xl border border-glass-border bg-glass px-6 py-3.5 font-medium text-ink/80 backdrop-blur transition-colors hover:bg-white/15"
+            className="rounded-xl border border-glass-border bg-glass px-6 py-3.5 font-medium text-ink/80 backdrop-blur transition-colors hover:bg-secondary"
           >
             Read the research
           </a>
         </div>
-        <div className="mt-10 flex gap-10">
+        <div className="mt-10 grid grid-cols-2 gap-6 sm:gap-10">
           <div>
             <div className="font-display text-3xl font-bold">83%</div>
-            <div className="mt-1 text-sm text-ink/55">
+            <div className="mt-1 text-sm text-muted-foreground">
               of Americans use cash monthly
             </div>
           </div>
           <div>
             <div className="font-display text-3xl font-bold text-accent">243K</div>
-            <div className="mt-1 text-sm text-ink/55">
+            <div className="mt-1 text-sm text-muted-foreground">
               debit cards compromised in 2025 (+90%)
             </div>
           </div>
@@ -279,14 +279,14 @@ function Problem() {
         </h2>
       </div>
       <div className="mt-6 grid gap-6 md:grid-cols-2">
-        <p className="text-pretty text-lg leading-relaxed text-ink/70">
+        <p className="text-pretty text-lg leading-relaxed text-muted-foreground">
           Physical cards keep ATMs exposed to skimmers, fake keypad overlays and
           chip-fallback attacks that force terminals back to the easily cloned
           magnetic stripe. A single skimming device can harvest 750 to 1,000
           cards in just three days, roughly $30,000 stolen before anyone
           notices.
         </p>
-        <p className="text-pretty text-lg leading-relaxed text-ink/70">
+        <p className="text-pretty text-lg leading-relaxed text-muted-foreground">
           Meanwhile, U.S. bank branches fell 5.6% between 2019 and 2023, yet
           over 83% of consumers still rely on cash every month. Tapping a phone
           instead of a card doesn&apos;t fix the problem. It only digitizes the
@@ -329,7 +329,7 @@ function Solution() {
         <h2 className="mt-3 font-display text-3xl font-bold tracking-tight">
           How Loto Punto closes the gap
         </h2>
-        <p className="mt-3 text-ink/60">
+        <p className="mt-3 text-muted-foreground">
           A distributed, cardless workflow across three separate checkpoints: the ATM, your phone and your bank.
         </p>
       </div>
@@ -346,13 +346,13 @@ function Solution() {
                   ? "bg-brand/20 text-accent"
                   : f.tone === "accent"
                     ? "bg-accent/20 text-accent"
-                    : "bg-white/10 text-ink/80")
+                    : "bg-secondary text-ink/80")
               }
             >
               {f.step}
             </div>
             <h3 className="mt-4 font-display text-lg font-semibold">{f.title}</h3>
-            <p className="mt-2 text-sm leading-relaxed text-ink/60">{f.body}</p>
+            <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{f.body}</p>
           </div>
         ))}
       </div>
@@ -363,7 +363,7 @@ function Solution() {
 function ResearchBand() {
   return (
     <section id="research" className="mt-16 scroll-mt-24">
-      <div className="overflow-hidden rounded-3xl border border-glass-border bg-gradient-to-r from-white/10 to-white/[0.03] p-8 backdrop-blur-xl md:p-10">
+      <div className="overflow-hidden rounded-3xl border border-glass-border bg-gradient-to-r from-secondary to-glass p-8 backdrop-blur-xl md:p-10">
         <div className="grid gap-8 md:grid-cols-[1.4fr_1fr] md:items-center">
           <div>
             <span className="text-xs font-medium uppercase tracking-[0.2em] text-accent">
@@ -374,7 +374,7 @@ function ResearchBand() {
               devices and instant payment rails mitigate security
               vulnerabilities inherent to physical cards in ATMs?&rdquo;
             </p>
-            <p className="mt-4 text-pretty leading-relaxed text-ink/60">
+            <p className="mt-4 text-pretty leading-relaxed text-muted-foreground">
               Removing the card shifts risk away from hardware and toward
               software, identity and telecom channels. The research names those
               new threats openly: SIM swapping, mobile malware and scams that
@@ -384,15 +384,15 @@ function ResearchBand() {
           <div className="grid grid-cols-2 gap-4">
             <div className="rounded-xl border border-glass-border bg-glass p-4">
               <div className="font-display text-2xl font-bold">0</div>
-              <div className="mt-1 text-xs text-ink/55">card readers</div>
+              <div className="mt-1 text-xs text-muted-foreground">card readers</div>
             </div>
             <div className="rounded-xl border border-glass-border bg-glass p-4">
               <div className="font-display text-2xl font-bold">3</div>
-              <div className="mt-1 text-xs text-ink/55">separate checkpoints (ATM, phone, bank)</div>
+              <div className="mt-1 text-xs text-muted-foreground">separate checkpoints (ATM, phone, bank)</div>
             </div>
             <div className="col-span-2 rounded-xl border border-glass-border bg-glass p-4">
               <div className="font-display text-2xl font-bold text-accent">24/7</div>
-              <div className="mt-1 text-xs text-ink/55">instant payment settlement</div>
+              <div className="mt-1 text-xs text-muted-foreground">instant payment settlement</div>
             </div>
           </div>
         </div>
@@ -412,7 +412,7 @@ function DemoSection() {
           <h2 className="mt-3 font-display text-3xl font-bold tracking-tight">
             See a withdrawal, start to finish
           </h2>
-          <p className="mt-3 text-ink/60">
+          <p className="mt-3 text-muted-foreground">
             Phone number, one-time code, instant payment, cash. Press play and
             the video starts right here. Nothing loads from YouTube until you
             click.
@@ -422,7 +422,7 @@ function DemoSection() {
           href="https://youtu.be/PQ8DxtPN9ck"
           target="_blank"
           rel="noopener noreferrer"
-          className="self-start rounded-xl bg-brand px-6 py-3.5 font-medium text-deep shadow-lg shadow-brand/30 transition-colors hover:bg-brand/90 md:self-auto"
+          className="self-start rounded-xl bg-brand px-6 py-3.5 font-medium text-primary-foreground shadow-lg shadow-brand/30 transition-colors hover:bg-brand/90 md:self-auto"
         >
           Watch on YouTube
         </a>
@@ -465,7 +465,7 @@ function PaperSection() {
           Agentic Teller Machines: Architecting Secure Cardless Interfaces for
           Inclusive Cash Access
         </h2>
-        <p className="mt-4 text-pretty leading-relaxed text-ink/60">
+        <p className="mt-4 text-pretty leading-relaxed text-muted-foreground">
           The paper proposes a distributed ATM where the phone replaces the card
           and PIN, and real-time account-to-account rails replace card networks.
           This removes physical skimming risk while settling every withdrawal
@@ -474,7 +474,7 @@ function PaperSection() {
       </div>
 
       <div className="mt-8 overflow-hidden rounded-2xl border border-glass-border bg-glass backdrop-blur-xl">
-        <div className="grid grid-cols-[1fr_1.3fr_1.3fr] gap-4 border-b border-glass-border px-5 py-3 text-xs font-medium uppercase tracking-[0.15em] text-ink/50">
+        <div className="grid grid-cols-[1fr_1.3fr_1.3fr] gap-4 border-b border-glass-border px-5 py-3 text-xs font-medium uppercase tracking-[0.15em] text-muted-foreground">
           <span>Category</span>
           <span>Legacy ATM</span>
           <span className="text-accent">Cardless ATM</span>
@@ -485,7 +485,7 @@ function PaperSection() {
             className="grid grid-cols-[1fr_1.3fr_1.3fr] gap-4 border-b border-glass-border/60 px-5 py-4 text-sm last:border-b-0"
           >
             <span className="font-semibold text-ink">{cat}</span>
-            <span className="text-ink/55">{old}</span>
+            <span className="text-muted-foreground">{old}</span>
             <span className="text-ink/85">{next}</span>
           </div>
         ))}
@@ -495,7 +495,7 @@ function PaperSection() {
         <a
           href={url}
           download="agentic-teller-machines.pdf"
-          className="rounded-xl bg-brand px-6 py-3.5 font-medium text-deep shadow-lg shadow-brand/30 transition-colors hover:bg-brand/90"
+          className="rounded-xl bg-brand px-6 py-3.5 font-medium text-primary-foreground shadow-lg shadow-brand/30 transition-colors hover:bg-brand/90"
         >
           Download PDF
         </a>
@@ -503,7 +503,7 @@ function PaperSection() {
           href={url}
           target="_blank"
           rel="noopener noreferrer"
-          className="rounded-xl border border-glass-border bg-glass px-6 py-3.5 font-medium text-ink/80 backdrop-blur transition-colors hover:bg-white/15"
+          className="rounded-xl border border-glass-border bg-glass px-6 py-3.5 font-medium text-ink/80 backdrop-blur transition-colors hover:bg-secondary"
         >
           Open in new tab
         </a>
@@ -525,7 +525,7 @@ function PaperSection() {
 
 function Footer() {
   return (
-    <footer className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-glass-border pt-8 text-sm text-ink/40 md:flex-row">
+    <footer className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-glass-border pt-8 text-sm text-muted-foreground md:flex-row">
       <span>Loto Punto · concept prototype · Secure cardless cash access</span>
       <span>Bringing affordable cash back to banking deserts</span>
     </footer>
@@ -537,9 +537,9 @@ function Index() {
     <div className="relative min-h-screen overflow-hidden bg-deep font-sans text-ink">
       {/* ambient gradient light */}
       <div className="pointer-events-none absolute inset-0" aria-hidden="true">
-        <div className="lp-blob absolute -left-16 -top-24 size-[36rem] rounded-full bg-brand/40 blur-3xl" />
-        <div className="lp-blob-rev absolute -right-24 top-1/3 size-[32rem] rounded-full bg-accent/30 blur-3xl" />
-        <div className="absolute bottom-0 left-1/4 size-[28rem] rounded-full bg-white/15 blur-3xl" />
+        <div className="lp-blob absolute -left-16 -top-24 size-[36rem] rounded-full bg-brand/10 blur-3xl" />
+        <div className="lp-blob-rev absolute -right-24 top-1/3 size-[32rem] rounded-full bg-brand/5 blur-3xl" />
+        <div className="absolute bottom-0 left-1/4 size-[28rem] rounded-full bg-glass blur-3xl" />
       </div>
 
       <div className="relative mx-auto max-w-6xl px-6 py-10">

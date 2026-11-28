@@ -80,7 +80,7 @@ export function InstallPrompt() {
           <div className="font-display text-sm font-semibold text-ink">
             Install Loto Punto
           </div>
-          <p className="mt-0.5 text-xs leading-relaxed text-ink/60">
+          <p className="mt-0.5 text-xs leading-relaxed text-muted-foreground">
             {showIosHint && !promptEvent
               ? "Tap Share, then “Add to Home Screen”."
               : "Add it to your home screen for instant, offline-ready access."}
@@ -90,7 +90,7 @@ export function InstallPrompt() {
           {promptEvent ? (
             <button
               onClick={install}
-              className="rounded-lg bg-brand px-4 py-2 text-sm font-medium text-deep transition-colors hover:bg-brand/90"
+              className="rounded-lg bg-brand px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-brand/90"
             >
               Install
             </button>
@@ -98,7 +98,7 @@ export function InstallPrompt() {
           <button
             onClick={dismiss}
             aria-label="Dismiss install banner"
-            className="rounded-lg border border-glass-border px-3 py-2 text-sm text-ink/70 transition-colors hover:bg-white/10"
+            className="rounded-lg border border-glass-border px-3 py-2 text-sm text-muted-foreground transition-colors hover:bg-secondary"
           >
             Not now
           </button>
