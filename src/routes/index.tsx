@@ -221,9 +221,9 @@ function Hero() {
           Financial access, reimagined
         </span>
         <h1 className="mt-5 font-display text-5xl font-bold leading-[1.05] tracking-tight md:text-6xl">
-          No card. No skimmers.
+          No card. No PIN pad.
           <br />
-          <span className="text-white/50">No PIN pad.</span>
+          <span className="text-white/50">No fraud</span>
         </h1>
         <p className="mt-6 max-w-md text-lg leading-relaxed text-ink/70">
           Withdraw cash with just your phone number and a one-time code sent to
